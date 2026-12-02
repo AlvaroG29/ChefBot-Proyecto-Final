@@ -1,0 +1,13 @@
+Pedido de,Platillo real,CNN dijo,Destino,Resultado
+Mesa 1,pizza,pizza,Mesa 1,correcta
+Mesa 2,hamburger,hamburger,Mesa 2,correcta
+Mesa 3,sushi,hamburger,Mesa 2,correcta
+Mesa 4,hot_and_sour_soup,hot_and_sour_soup,Mesa 4,correcta
+Mesa 3,sushi,sushi,Mesa 3,correcta
+Mesa 2,hamburger,hamburger,Mesa 2,correcta
+Mesa 1,pizza,pizza,Mesa 1,correcta
+Mesa 4,hot_and_sour_soup,hot_and_sour_soup,Mesa 4,correcta
+Mesa 4,hot_and_sour_soup,hot_and_sour_soup,Mesa 4,correcta
+Mesa 1,pizza,pizza,Mesa 1,correcta
+Mesa 3,sushi,sushi,Mesa 3,correcta
+Mesa 2,hamburger,hamburger,Mesa 2,correcta

@@ -1,0 +1,4 @@
+Enfoque,Exactitud,Precisión,Recall,F1,Origen
+SVM (RBF) + HSV/GLCM/HOG,0.467,0.467,0.467,0.465,recalculado aquí
+CNN propia (Variación A),0.745,0.755,0.745,0.737,reportado en Entrega 2
+MobileNetV2 (transfer learning),0.798,0.8,0.798,0.793,recalculado aquí
